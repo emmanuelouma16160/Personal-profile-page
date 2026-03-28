@@ -1,0 +1,61 @@
+Overview
+
+This is a personal portfolio website for Emmanuel, a passionate web developer specializing in building modern, responsive, and user-friendly digital experiences. The website showcases Emmanuel’s skills, projects, and provides a way for visitors to get in touch. It’s designed to be professional, visually appealing, and fully responsive across all devices.
+
+Features
+Navigation
+A fixed, clean navbar with links to Home, About Me, Skills, and Contact pages.
+Hover effects for navigation links for better interactivity.
+Home Page
+Hero section with profile image.
+Welcome message with an introduction to Emmanuel.
+Modern linear gradient golden background with subtle shimmer animation.
+Buttons with hover effects to encourage user interaction.
+About Page
+Detailed description of Emmanuel’s experience, expertise, and approach.
+Structured layout with sections for readability.
+Professional and clean typography.
+Skills Page
+Lists Emmanuel’s core skills:
+Front-End Web Development
+UI/UX Design
+JavaScript Logic & Problem Solving
+Project Building (with examples: Weather App, To-do App, Rock-Paper-Scissors Game, Portfolio Website)
+Styled lists and paragraphs for easy readability.
+Shares same background and styling as the Home page for consistency.
+Contact Page
+A contact form with:
+Name, Phone, Email, and Message fields.
+Submit and Reset buttons with hover effects.
+Social media links for GitHub, LinkedIn, and Instagram.
+Direct email link for easy communication.
+Footer
+Consistent across all pages.
+Contains:
+Brand section
+Quick links navigation
+Contact information
+Social media links
+Stylish bottom bar with copyright notice.
+Animations and Styling
+Subtle shimmer animation on home/skills backgrounds.
+Hover effects on buttons, links, and icons.
+Text and heading animations for improved visual appeal.
+Fully mobile responsive layout.
+Technologies Used
+HTML5 – Semantic markup for content structure.
+CSS3 – Styling, animations, hover effects, responsive design.
+Flexbox & CSS Grid – For content alignment and layout.
+Font Awesome – Icons for social media links.
+Responsive Design – Works seamlessly on desktop, tablet, and mobile devices.
+Project Structure
+portfolio-website/
+│
+├── index.html        # Home page
+├── about.html        # About Me page
+├── skills.html       # Skills page
+├── contact.html      # Contact page
+├── style.css         # Main CSS file
+├── logo.png          # Logo image
+├── ouma suit.jpg     # Profile image
+└── README.md         # Project documentation
